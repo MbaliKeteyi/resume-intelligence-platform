@@ -1,0 +1,52 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Uploads (runtime data, never commit)
+/tmp/uploads/
+uploads/
+
+# ML Models (large binaries)
+*.pt
+*.pth
+*.bin
+models/
+
+# Logs
+*.log
+logs/
+
+# Node (if frontend is added)
+node_modules/
